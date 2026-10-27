@@ -1,0 +1,76 @@
+{
+  "status": "retrospective audit of a published calculation-to-experiment comparison; not an independent implementation validation",
+  "source_id": "naca-tn-1270",
+  "sample_count": 7,
+  "metrics": {
+    "relative_quantities": "signed percent error = 100*(published generalized calculation - experiment)/experiment",
+    "zero_lift_angle": "signed difference = published generalized calculation - experiment, degrees"
+  },
+  "summary": {
+    "lift_curve_slope_per_deg": {
+      "mean_absolute": 1.611017,
+      "maximum_absolute": 3.837209,
+      "root_mean_square": 2.089666
+    },
+    "cl_max": {
+      "mean_absolute": 2.690921,
+      "maximum_absolute": 4.545455,
+      "root_mean_square": 2.94705
+    },
+    "zero_lift_angle_deg": {
+      "mean_absolute": 0.142857,
+      "maximum_absolute": 0.2,
+      "root_mean_square": 0.160357
+    }
+  },
+  "geometry_check": {
+    "relation": "aspect ratio = span^2/area",
+    "maximum_absolute_difference_from_tabulated_aspect_ratio": 0.003422,
+    "status": "all seven rows consistent within 0.2% relative tolerance"
+  },
+  "comparisons": [
+    {
+      "wing": "2.5-8-44,16",
+      "lift_curve_slope_per_deg_signed_percent_error": 0.365854,
+      "cl_max_signed_percent_error": -3.896104,
+      "zero_lift_angle_deg_signed_difference_deg": 0.0
+    },
+    {
+      "wing": "2.5-10-44,20",
+      "lift_curve_slope_per_deg_signed_percent_error": -3.837209,
+      "cl_max_signed_percent_error": -1.398601,
+      "zero_lift_angle_deg_signed_difference_deg": 0.2
+    },
+    {
+      "wing": "2.5-12-44,24",
+      "lift_curve_slope_per_deg_signed_percent_error": -2.528736,
+      "cl_max_signed_percent_error": 3.149606,
+      "zero_lift_angle_deg_signed_difference_deg": 0.2
+    },
+    {
+      "wing": "2.5-8-44,24",
+      "lift_curve_slope_per_deg_signed_percent_error": 0.0,
+      "cl_max_signed_percent_error": -1.459854,
+      "zero_lift_angle_deg_signed_difference_deg": 0.1
+    },
+    {
+      "wing": "3.5-8-44,14.7",
+      "lift_curve_slope_per_deg_signed_percent_error": -0.246305,
+      "cl_max_signed_percent_error": -4.545455,
+      "zero_lift_angle_deg_signed_difference_deg": -0.2
+    },
+    {
+      "wing": "3.5-10-44,18.4",
+      "lift_curve_slope_per_deg_signed_percent_error": -2.230047,
+      "cl_max_signed_percent_error": -1.37931,
+      "zero_lift_angle_deg_signed_difference_deg": 0.1
+    },
+    {
+      "wing": "3.5-12-44,22.1",
+      "lift_curve_slope_per_deg_signed_percent_error": -2.068966,
+      "cl_max_signed_percent_error": 3.007519,
+      "zero_lift_angle_deg_signed_difference_deg": 0.2
+    }
+  ],
+  "acceptance": "No pass/fail criterion: the comparison was selected after the published results were known and Table II reports no measurement uncertainty."
+}

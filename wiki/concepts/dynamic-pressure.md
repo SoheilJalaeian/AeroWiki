@@ -14,7 +14,7 @@ For a stated flow condition and reference area, lift and drag can be represented
 
 ## Evidence and limits
 
-The [NASA Glenn source note](../../sources/source-notes/nasa-glenn-dynamic-pressure.md) documents the definition and teaching derivation. It gives no measured validation data. The simple equality between dynamic pressure and a static-to-total pressure difference must not be carried into arbitrary compressible flow without an appropriate flow model.
+The [NASA Glenn source note](../../sources/source-notes/nasa-glenn-dynamic-pressure.md) documents the definition and teaching derivation. [MIT 16.100 lecture 8, p. 3](../../sources/source-notes/mit-ocw-16-100-lecture-8.md) independently uses freestream $q_\infty=\rho_\infty V_\infty^2/2$ to normalize aerodynamic forces. Neither provides measured validation data. The simple equality between dynamic pressure and a static-to-total pressure difference must not be carried into arbitrary compressible flow without an appropriate flow model.
 
 ## Connections
 

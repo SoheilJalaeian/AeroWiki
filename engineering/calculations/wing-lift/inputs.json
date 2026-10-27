@@ -1,0 +1,8 @@
+{
+  "description": "Illustrative inputs chosen to exercise the coefficient relation; not measured aircraft data",
+  "density_kg_m3": 1.2,
+  "speed_m_s": 30.0,
+  "wing_reference_area_m2": 10.0,
+  "whole_wing_lift_coefficient": 0.5,
+  "sensitivity_fraction": 0.1
+}

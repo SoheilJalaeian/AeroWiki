@@ -27,7 +27,9 @@ $$
 
 See [NASA Glenn: Role of the Mach Number](../../sources/source-notes/nasa-glenn-role-of-mach-number.md). Dimensions cancel: $(\mathrm{m/s})/(\mathrm{m/s})=1$. This is not physical validation.
 
-## Connections
+## Limits and connections
+
+The ratio alone does not establish a compressibility correction or the flow field.
 
 - [Concept page](../concepts/mach-number.md)
 - [Reynolds-number equation](reynolds-number.md)

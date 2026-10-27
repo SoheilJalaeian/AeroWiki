@@ -31,6 +31,6 @@ $$
 
 See [NASA Glenn: Drag Equation](../../sources/source-notes/nasa-glenn-drag-equation.md). The source's $C_d$ and $A$ are written here as $C_D$ and $S_{\mathrm{ref}}$. Units: $(\mathrm{Pa})(\mathrm{m^2})(1)=\mathrm{N}$. This is not physical validation.
 
-## Applications and connections
+## Limits, applications, and connections
 
 Useful for estimating drag when a coefficient is justified. See [drag](../concepts/drag.md) and the [lift equation](lift-equation.md).

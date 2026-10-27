@@ -1,0 +1,101 @@
+{
+  "description": "Manual transcription of smooth-leading-edge lift quantities from NACA TN 1270 Tables I and II; values visually checked against the scanned tables.",
+  "source_id": "naca-tn-1270",
+  "source_pages": {
+    "geometry": "report page 13, Table I",
+    "comparison": "report page 14, Table II"
+  },
+  "conventions": {
+    "lift_coefficient": "whole-wing CL = L/(q*S)",
+    "angle_of_attack": "wing root chord relative to freestream, degrees",
+    "lift_curve_slope": "dCL/dalpha per degree",
+    "reynolds_number": "based on mean aerodynamic chord",
+    "surface_condition": "smooth leading edge"
+  },
+  "rows": [
+    {
+      "wing": "2.5-8-44,16",
+      "taper_ratio": 2.5,
+      "aspect_ratio": 8.04,
+      "span_ft": 15.0,
+      "area_ft2": 27.994,
+      "mean_aerodynamic_chord_ft": 1.990,
+      "geometric_washout_deg": 4.5,
+      "reynolds_number": 4320000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0823, "zero_lift_angle_deg": -2.9, "cl_max": 1.48},
+      "experiment": {"lift_curve_slope_per_deg": 0.0820, "zero_lift_angle_deg": -2.9, "cl_max": 1.54}
+    },
+    {
+      "wing": "2.5-10-44,20",
+      "taper_ratio": 2.5,
+      "aspect_ratio": 10.05,
+      "span_ft": 15.0,
+      "area_ft2": 22.393,
+      "mean_aerodynamic_chord_ft": 1.592,
+      "geometric_washout_deg": 3.5,
+      "reynolds_number": 3490000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0827, "zero_lift_angle_deg": -3.0, "cl_max": 1.41},
+      "experiment": {"lift_curve_slope_per_deg": 0.0860, "zero_lift_angle_deg": -3.2, "cl_max": 1.43}
+    },
+    {
+      "wing": "2.5-12-44,24",
+      "taper_ratio": 2.5,
+      "aspect_ratio": 12.06,
+      "span_ft": 15.0,
+      "area_ft2": 18.661,
+      "mean_aerodynamic_chord_ft": 1.328,
+      "geometric_washout_deg": 3.0,
+      "reynolds_number": 2870000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0848, "zero_lift_angle_deg": -3.0, "cl_max": 1.31},
+      "experiment": {"lift_curve_slope_per_deg": 0.0870, "zero_lift_angle_deg": -3.2, "cl_max": 1.27}
+    },
+    {
+      "wing": "2.5-8-44,24",
+      "taper_ratio": 2.5,
+      "aspect_ratio": 8.04,
+      "span_ft": 15.0,
+      "area_ft2": 27.994,
+      "mean_aerodynamic_chord_ft": 1.990,
+      "geometric_washout_deg": 2.4,
+      "reynolds_number": 4320000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0795, "zero_lift_angle_deg": -3.1, "cl_max": 1.35},
+      "experiment": {"lift_curve_slope_per_deg": 0.0795, "zero_lift_angle_deg": -3.2, "cl_max": 1.37}
+    },
+    {
+      "wing": "3.5-8-44,14.7",
+      "taper_ratio": 3.5,
+      "aspect_ratio": 8.03,
+      "span_ft": 15.0,
+      "area_ft2": 28.021,
+      "mean_aerodynamic_chord_ft": 2.070,
+      "geometric_washout_deg": 3.0,
+      "reynolds_number": 4000000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0810, "zero_lift_angle_deg": -3.6, "cl_max": 1.47},
+      "experiment": {"lift_curve_slope_per_deg": 0.0812, "zero_lift_angle_deg": -3.4, "cl_max": 1.54}
+    },
+    {
+      "wing": "3.5-10-44,18.4",
+      "taper_ratio": 3.5,
+      "aspect_ratio": 10.04,
+      "span_ft": 15.0,
+      "area_ft2": 22.418,
+      "mean_aerodynamic_chord_ft": 1.656,
+      "geometric_washout_deg": 3.0,
+      "reynolds_number": 4000000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0833, "zero_lift_angle_deg": -3.4, "cl_max": 1.43},
+      "experiment": {"lift_curve_slope_per_deg": 0.0852, "zero_lift_angle_deg": -3.5, "cl_max": 1.45}
+    },
+    {
+      "wing": "3.5-12-44,22.1",
+      "taper_ratio": 3.5,
+      "aspect_ratio": 12.06,
+      "span_ft": 15.0,
+      "area_ft2": 18.656,
+      "mean_aerodynamic_chord_ft": 1.382,
+      "geometric_washout_deg": 3.0,
+      "reynolds_number": 4000000.0,
+      "generalized_calculation": {"lift_curve_slope_per_deg": 0.0852, "zero_lift_angle_deg": -3.3, "cl_max": 1.37},
+      "experiment": {"lift_curve_slope_per_deg": 0.0870, "zero_lift_angle_deg": -3.5, "cl_max": 1.33}
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "analytically checked illustrative output; physically unvalidated",
+  "dynamic_pressure_Pa": 540.0,
+  "lift_N": 2700.0,
+  "sensitivity": {
+    "density_kg_m3": {
+      "minus_10_percent_N": 2430.0,
+      "plus_10_percent_N": 2970.0
+    },
+    "speed_m_s": {
+      "minus_10_percent_N": 2187.0,
+      "plus_10_percent_N": 3267.0
+    },
+    "wing_reference_area_m2": {
+      "minus_10_percent_N": 2430.0,
+      "plus_10_percent_N": 2970.0
+    },
+    "whole_wing_lift_coefficient": {
+      "minus_10_percent_N": 2430.0,
+      "plus_10_percent_N": 2970.0
+    }
+  },
+  "checks": "q*S*CL identity and zero-speed/zero-coefficient limits passed"
+}

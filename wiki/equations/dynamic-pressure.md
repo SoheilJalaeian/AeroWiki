@@ -25,8 +25,8 @@ $$
 
 ## Source and checks
 
-The [NASA Glenn source note](../../sources/source-notes/nasa-glenn-dynamic-pressure.md) records the definition and the scope of its displayed derivation. Units: $(\mathrm{kg/m^3})(\mathrm{m^2/s^2})=\mathrm{kg/(m\,s^2)}=\mathrm{Pa}$. At $V=0$, this defined $q$ is zero. Neither check validates a predictive model.
+The [NASA Glenn source note](../../sources/source-notes/nasa-glenn-dynamic-pressure.md) records the definition and the scope of its displayed derivation. [MIT 16.100 lecture 8, p. 3](../../sources/source-notes/mit-ocw-16-100-lecture-8.md) gives the freestream version. Units: $(\mathrm{kg/m^3})(\mathrm{m^2/s^2})=\mathrm{kg/(m\,s^2)}=\mathrm{Pa}$. At $V=0$, this defined $q$ is zero. Neither check validates a predictive model.
 
-## Applications and connections
+## Limits, applications, and connections
 
 Dynamic pressure appears in the [lift equation](lift-equation.md) and [drag equation](drag-equation.md). See the [concept page](../concepts/dynamic-pressure.md).

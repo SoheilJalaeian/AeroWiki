@@ -14,8 +14,8 @@ Obsidian can open this repository as a vault; Markdown links also work in GitHub
 
 ## Boundaries
 
-The first pilot pages are educational summaries of five named NASA Glenn web pages. They are not a validated engineering model. Future textbook or paper ingestion requires actual access to those materials. `engineering/` results must carry their own verification and validation status.
+The aerodynamics pilot combines NASA Glenn educational pages, reviewed MIT OpenCourseWare notes, and a preserved NACA wind-tunnel report. Its NACA benchmark audit is a retrospective check of published values, not an independently validated aircraft model. Future textbook or paper ingestion requires actual access to those materials. `engineering/` results carry their own verification and validation status.
 
 ## Check links
 
-Run `python scripts/validate_links.py` to check local Markdown links. External URLs are not fetched by this script.
+Run `python scripts/audit_repository.py` for local Markdown links and fragments, index coverage, duplicate source IDs, and key record fields. External URLs and technical correctness require separate review. `python scripts/validate_links.py` remains a simpler link-only check.

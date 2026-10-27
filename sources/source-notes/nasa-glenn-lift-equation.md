@@ -19,6 +19,7 @@
 - Introductory coefficient relation, not a stand-alone prediction of lift coefficient.
 - No specific geometry, coefficient data, experimental dataset, or uncertainty estimate was ingested.
 - NASA's page uses $C_l$ and $A$; the wiki equation uses $C_L$ and $S$ for a clearly stated wing reference area.
+- [MIT lecture 8](mit-ocw-16-100-lecture-8.md) uses $C_L$ for a three-dimensional wing and $c_l$ for a two-dimensional airfoil section. The NASA symbol on this page is paired with wing area, so its notation should not be confused with MIT's section coefficient.
 
 ## Related wiki pages
 
