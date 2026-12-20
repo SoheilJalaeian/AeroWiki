@@ -1,6 +1,6 @@
 # Project status
 
-**As of:** 2026-10-27
+**As of:** 2026-12-20
 
 **Current phase:** Phase 1 complete — Phase 2 project-selection gate (Phase 0 complete)
 
@@ -10,6 +10,7 @@
 
 ## Done
 
+- Added the [v1.0 dashboard](../index.html) with an offline reader, linked knowledge map, local study checklist and interactive views of both engineering records.
 - Created the repository structure, operating rules, templates, index, change log, learning trackers, and AI workspace.
 - Registered five initial NASA Glenn pages plus NASA's boundary-layer page and six MIT OpenCourseWare PDFs. Integrated an independent whole-wing lift definition and added introductory coverage of the remaining pilot topics.
 - Initialized local Git and added a local Markdown-link check.

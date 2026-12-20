@@ -2,6 +2,8 @@
 
 This is the primary navigation index. Pages describe their evidence and current limits.
 
+- [AeroWiki dashboard](index.html) — open locally to search the technical library, follow connections, explore the lift calculation and compare NACA measurements.
+
 ## Aerodynamics pilot
 
 - [Dynamic pressure](wiki/concepts/dynamic-pressure.md) — flow scaling quantity used in aerodynamic force coefficients.

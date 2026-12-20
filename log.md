@@ -39,3 +39,11 @@ Append new dated entries below. Preserve previous entries.
 - **Technical decisions:** Treat Table II values as configuration-specific experimental evidence. Report discrepancy metrics without a pass/fail threshold because the source was selected after results were visible and the table does not state measurement uncertainty. Do not present the audit as an independent implementation validation.
 - **Checks:** Visually inspected rendered title, method, Table I, and Table II pages; ran the benchmark script, repository audit and unit fixtures, both engineering calculations, and `git diff --check`.
 - **Unresolved issues:** The illustrative wing-lift output remains physically unvalidated; no AEKS lifting-line implementation or prospectively defined validation exists; qualified review, a first applied project, and a personal learning assessment remain open.
+
+## 2026-12-20 — AeroWiki v1.0 offline dashboard
+
+- Added a searchable reader for the 33 indexed technical records, an interactive map of Markdown links, an equation carousel, bookmarks and a local study checklist.
+- Connected the lift calculator and NACA comparison to the existing engineering records. Preserved the source documents and retained the limits on interpretation. The generated aircraft illustration is decorative.
+- Added a dashboard data generator, regression tests, setup instructions and a preview. Updated the index, project status and contributor checklist.
+- Checked desktop and mobile layouts in headless Chrome, opened all 33 pages, compared the calculator with the saved baseline and eight sensitivity results, and checked all seven wings across three metrics. Re-ran the Python examples, repository audit, dashboard freshness check and unit tests.
+- The release covers navigation and reproducibility. Physical validation, qualified review and the first applied project remain open.
